@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Startup Lahore</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0f172a;
+      color: white;
+      padding: 15px 20px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    nav h1 {
+      font-size: 22px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    nav ul li {
+      margin: 10px 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(to right, #2563eb, #7c3aed);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: white;
+      color: #2563eb;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 40px 20px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .card {
+      background: #f1f5f9;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    /* RESPONSIVE */
+    @media (min-width: 768px) {
+
+      nav ul {
+        flex-direction: row;
+        justify-content: flex-end;
+        width: auto;
+        margin-top: 0;
+      }
+
+      nav ul li {
+        margin: 0 15px;
+      }
+
+      .hero h2 {
+        font-size: 40px;
+      }
+
+      .services {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav>
+      <h1>TechStartup Lahore</h1>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h2>Innovating the Future</h2>
+      <p>We build modern tech solutions in Lahore.</p>
+      <a href="#" class="btn">Get Started</a>
+    </section>
+
+    <!-- ABOUT -->
+    <section>
+      <h2>About Us</h2>
+      <p>We are a Lahore-based tech startup focused on building scalable and modern digital products.</p>
+    </section>
+
+    <!-- SERVICES -->
+    <section>
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="card">
+          <h3>Web Development</h3>
+          <p>Modern and responsive websites.</p>
+        </div>
+        <div class="card">
+          <h3>App Development</h3>
+          <p>Android & iOS applications.</p>
+        </div>
+        <div class="card">
+          <h3>UI/UX Design</h3>
+          <p>Beautiful and user-friendly designs.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 TechStartup Lahore. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
